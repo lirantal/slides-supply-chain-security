@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This presentation has moved to [`lirantal/talks/slides/supply-chain-security`](https://github.com/lirantal/talks/tree/main/slides/supply-chain-security).
+> Please use the new location for current materials, updates, issues, and contributions. This repository is retained as a read-only historical archive.
+
 # Welcome to [Slidev](https://github.com/slidevjs/slidev)!
 
 To start the slide show:
